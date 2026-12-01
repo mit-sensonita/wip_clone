@@ -1,0 +1,565 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    display: flex;
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+/* Sidebar */
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 72px;
+    position: sticky;
+    align-items: center;
+    padding: 16px 8px;
+    top: 0;
+    left: 0;
+    height: 100vh;
+}
+
+/* Main */
+.main {
+    display: flex;
+    margin: 0 auto;
+    max-width: 1024px;
+    vertical-align: top;
+}
+
+/* Center left */
+.center-left {
+    flex: 1;
+    width: 682px;
+    max-width: 100%;
+    min-width: 0;
+    border-left: 1px solid rgb(203, 203, 203);
+    border-right: 1px solid rgb(203, 203, 203);
+    height: 100vh;
+}
+
+/* Center right */
+.center-right {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    width: 320px;
+    padding-left: 10px;
+}
+
+/* Sidebar icons */
+.sidebar-center svg {
+    width: 28px;
+    height: 28px;
+    color: #000000;
+    transition: color 0.2s;
+    padding: 10px;
+    border-radius: 14px;
+    box-sizing: content-box;
+    margin: -10px;
+}
+
+/* Sidebar icons hover */
+.sidebar-center svg:hover {
+    background: #f6f6f6;
+    border-radius: 10px;
+    color: #000000;
+    width: 28px;
+    display: inline-block;
+}
+
+/* Bottom */
+.bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 4px;
+}
+
+/* Join button */
+.join-btn {
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: -0.2px;
+}
+
+/* Key button */
+.key-btn {
+    width: 45px;
+    height: 20px;
+    border-radius: 5px;
+    background: #f2f2f2;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #131212;
+    transition: background 0.15s;
+}
+
+/* Key button icon */
+.key-btn svg {
+    background-color: rgb(234, 231, 231);
+    border-radius: 6px;
+    width: 200px;
+    height: 32px;
+}
+
+/* Key button hover */
+.key-btn:hover {
+    background: #e8e8e8;
+}
+
+/* Login title */
+.login-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 30px;
+    margin-top: 15px;
+}
+
+/* Magic button */
+.btn-magic {
+    width: 96%;
+    padding: 13px;
+    background: #8b5cf6;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 400;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    border: 1px solid blue;
+    letter-spacing: 0.2px;
+    margin-left: 15px;
+    margin-bottom: 10px;
+}
+
+/* Magic button hover */
+.btn-magic:hover {
+    background: #7138f7;
+    border: 1px solid blue;
+    cursor: pointer;
+}
+
+/* Telegram button */
+.btn-telegram {
+    width: 96%;
+    padding: 13px;
+    background: #3b82f6;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-left: 15px;
+    margin-bottom: 10px;
+}
+
+/* Telegram button hover */
+.btn-telegram:hover {
+    background: #0c5dde;
+    cursor: pointer;
+}
+
+/* Divider */
+.divider {
+    text-align: center;
+    color: #999;
+    font-size: 14px;
+    position: relative;
+    margin: 4px 0;
+}
+
+/* Input field */
+.input-field {
+    width: 96%;
+    padding: 13px;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    font-size: 15px;
+    color: #141414;
+    outline: none;
+    box-sizing: border-box;
+    margin-left: 15px;
+    margin-bottom: 10px;
+}
+
+/* Input placeholder */
+.input-field::placeholder {
+    color: #aaa;
+}
+
+/* Input focus */
+.input-field:focus {
+    border-color: #aaa;
+}
+
+/* Email button */
+.btn-email {
+    width: 96%;
+    padding: 13px;
+    background: #111;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-left: 15px;
+    margin-bottom: 10px;
+}
+
+/* Email button hover */
+.btn-email:hover {
+    background: #302f2f;
+}
+
+/* Forgot password */
+.forgot-password {
+    text-align: center;
+    color: #888;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 4px;
+}
+
+/* Left sidebar */
+.left-sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 72px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 10px 0;
+}
+
+/* Sidebar top */
+.sidebar-top {
+    margin-top: 8px;
+}
+
+/* Sidebar logo */
+.sidebar-top img {
+    width: 32px;
+}
+
+/* Sidebar center */
+.sidebar-center {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Sidebar center svg */
+.sidebar-center svg {
+    width: 28px;
+    height: 28px;
+    color: #000000;
+    transition: color 0.2s;
+}
+
+/* Sidebar bottom */
+.sidebar-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+/* Sidebar bottom icons */
+.sidebar-bottom svg {
+    width: 20px;
+    height: 30px;
+}
+
+/* Btn join */
+.btn-join {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FAD000;
+    color: #000000;
+    font-weight: 400;
+    text-decoration: none;
+    font-size: 14px;
+    width: 45px;
+    height: 35px;
+    border-radius: 10px;
+    font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Btn key */
+.btn-key {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e5e7eb;
+    color: #000000;
+    width: 45px;
+    height: 35px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+
+    /* Body */
+    body {
+        padding-bottom: 65px;
+    }
+
+    /* Bottom nav bar */
+    .left-sidebar {
+        display: flex !important;
+        flex-direction: row;
+        width: 100%;
+        height: auto;
+        position: fixed;
+        bottom: 0;
+        top: auto;
+        left: 0;
+        padding: 8px 16px;
+        background: #fff;
+        border-top: 1px solid #e5e7eb;
+        justify-content: space-around;
+        z-index: 100;
+    }
+
+    .sidebar-top,
+    .sidebar-bottom {
+        display: none;
+    }
+
+    .sidebar-center {
+        flex-direction: row;
+        gap: 0;
+        width: 100%;
+        justify-content: space-around;
+    }
+
+    .sidebar-center svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    /* Hide extra nav items, keep 5 */
+    .sidebar-center a:nth-child(4),
+    .sidebar-center a:nth-child(5),
+    .sidebar-center a:nth-child(6) {
+        display: none;
+    }
+    .sidebar-center a:nth-child(1) { order: 1; }
+    .sidebar-center a:nth-child(7) { order: 2; }
+    .sidebar-center a:nth-child(3) { order: 3; }
+    .sidebar-center a:nth-child(2) { order: 4; }
+    .sidebar-center a:nth-child(8) { order: 5; }
+
+    /* Layout */
+    .right-section { display: none; }
+
+    .main-content,
+    .main-container {
+        padding-left: 0;
+    }
+
+    .main-content {
+        height: auto;
+    }
+
+    .main {
+        flex-direction: column;
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .center-left {
+        width: 100%;
+    }
+
+    .center-right {
+        display: none; 
+    }
+
+    /* Feed  */
+    .feed-section {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    /* Post card */
+    .first-main {
+        padding: 16px;
+        border-radius: 0;
+        border-left: none;
+        border-right: none;
+    }
+
+    .post-body {
+        padding-left: 0;
+        font-size: 15px;
+    }
+
+    .post-actions {
+        padding-left: 0;
+    }
+
+    .post-text {
+        font-size: 16px;
+    }
+
+    /* ── WIP Modal ── */
+    .overlay {
+        align-items: flex-end;
+    }
+
+    .wip-modal {
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .wip-inner {
+        border-radius: 24px 24px 0 0;
+        padding: 24px 20px 36px;
+        min-height: 60vh;
+    }
+
+    .wip-header h1 {
+        font-size: 28px;
+        letter-spacing: -0.4px;
+    }
+
+    .wip-header p {
+        font-size: 18px;
+    }
+
+    .wip-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .wip-item {
+        padding: 14px 12px;
+    }
+
+    .wip-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .btn-join,
+    .btn-login {
+        width: 100%;
+        padding: 14px 20px;
+        font-size: 15px;
+    }
+
+    /*  Feature Popup  */
+    .popup-overlay {
+        align-items: flex-start;
+        padding: 0;
+    }
+
+    .popup-box {
+        width: 100%;
+        max-width: 100%;
+        min-height: 100vh;
+        border-radius: 0;
+        padding: 32px 20px;
+    }
+
+    .popup-features {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .popup-title {
+        font-size: 28px;
+    }
+
+    .popup-subtitle {
+        font-size: 15px;
+    }
+
+    .popup-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .btn-join-popup {
+        padding: 12px 20px;
+        font-size: 15px;
+        width: 100%;
+    }
+
+    .popup-feature-card {
+        padding: 16px;
+        border-radius: 14px;
+    }
+
+    .feature-title {
+        font-size: 16px;
+        font-weight: 700;
+        margin-bottom: 4px;
+    }
+
+    .feature-desc {
+        font-size: 14px;
+        color: #6b7280;
+    }
+
+    /* Profile popup */
+    .profile-popup {
+        left: 0;
+        right: auto;
+        width: 260px;
+        top: 48px;
+    }
+
+    .profile-card-popup {
+        left: 4px;
+        transform: none;
+        width: calc(100vw - 32px);
+        max-width: 320px;
+    }
+
+    /* Product popup */
+    .product-popup {
+        display: none;
+    }
+
+    /* Search bar */
+    .search {
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    /* Join card */
+    .join-card {
+        border-radius: 0;
+        margin: 0;
+    }
+
+    /* Avarta group */
+    .avatar-group {
+        margin-bottom: 20px;
+    }
+}

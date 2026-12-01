@@ -1,0 +1,600 @@
+/* Reset */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Body */
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f9f9f9;
+    min-height: 80vh;
+}
+
+/* Main container */
+.main-contain {
+    display: flex;
+    min-height: 100vh;
+    justify-content: space-evenly;
+}
+
+/* Left */
+.left {
+    flex: 1;
+    padding: 56px 64px;
+    display: flex;
+    align-items: end;
+    flex-direction: column;
+    gap: 32px;
+    width: 70%;
+    margin-left: 130px;
+}
+
+/* Right */
+.rigth {
+    flex: 1;
+    width: 70%;
+    background: #fff;
+    border-left: 1px solid #f9f9f9;
+    padding: 46px 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05),
+                0 1px 8px rgba(0, 0, 0, 0.02);
+}
+
+/* Brand */
+.brand {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+/* Brand logo */
+.brand-logo img {
+    width: 34px;
+    height: 34px;
+    background: #f5c518;
+    border-radius: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 18px;
+    font-style: italic;
+    color: #111;
+}
+
+/* Brand name */
+.brand-name {
+    font-size: 14px;
+    font-weight: 500;
+    color: #393838;
+}
+
+/* Pricing label */
+.pricing-label {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 6px;
+}
+
+/* Pricing amount */
+.pricing-amount {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 60px;
+}
+
+/* Amount */
+.pricing-amount .amount {
+    font-size: 36px;
+    font-weight: 600;
+    color: #403e3e;
+}
+
+/* Period */
+.pricing-amount .period {
+    font-size: 14px;
+    color: #888;
+    line-height: 1.4;
+}
+
+/* Summary box */
+.summary-box {
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    background: #fff;
+    overflow: hidden;
+}
+
+/* Summary item */
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 20px 30px;
+}
+
+/* Summary label */
+.s-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #111;
+}
+
+/* Summary sub */
+.s-sub {
+    font-size: 12px;
+    color: #999;
+    margin-top: 2px;
+}
+
+/* Summary price */
+.s-price {
+    font-size: 14px;
+    font-weight: 500;
+    color: #111;
+}
+
+/* Toggle row */
+.toggle-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    background: #f1f1f1;
+    border-top: 1px solid #f0f0f0;
+}
+
+/* Toggle */
+.toggle {
+    width: 36px;
+    height: 20px;
+    background: #ddd;
+    border-radius: 20px;
+    position: relative;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background 0.2s;
+}
+
+/* Toggle on */
+.toggle.on {
+    background: #22c55e;
+}
+
+/* Toggle knob */
+.toggle::after {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    background: #fff;
+    border-radius: 50%;
+    top: 2px;
+    left: 2px;
+    transition: left 0.2s;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+/* Toggle knob on */
+.toggle.on::after {
+    left: 18px;
+}
+
+/* Save badge */
+.save-badge {
+    background: #dcfce7;
+    color: #16a34a;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 20px;
+}
+
+/* Toggle label */
+.toggle-label {
+    font-size: 13px;
+    color: #555;
+}
+
+/* Toggle price */
+.toggle-price {
+    margin-left: auto;
+    font-size: 13px;
+    color: #555;
+}
+
+/* Totals */
+.totals {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Total row */
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 15px;
+    color: #333;
+}
+
+/* Total row last */
+.total-row:last-child {
+    border-bottom: none;
+}
+
+/* Total row bold */
+.total-row.bold {
+    color: #000000;
+    font-size: 15px;
+}
+
+/* Section title */
+.section-title {
+    font-size: 16px;
+    font-weight: 500;
+    color: #2e2c2c;
+}
+
+/* Label */
+label {
+    font-size: 13px;
+    color: #555;
+    display: block;
+    margin-bottom: 6px;
+}
+
+/* Input & select */
+input[type="text"],
+select {
+    width: 100%;
+    padding: 11px 14px;
+    font-family: inherit;
+    font-size: 14px;
+    color: #111;
+    background: #fff;
+    border-radius: 12px;
+    outline: none;
+    border: 1px solid #eee;
+    box-sizing: border-box;
+}
+
+/* Input & select focus */
+input[type="text"]:focus,
+select:focus {
+    border: 4px solid transparent;
+    background-image: linear-gradient(white, white),
+                      linear-gradient(to right, #add8e6, #87ceeb);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 0 10px rgba(173, 216, 230, 0.5);
+}
+
+/* Email input */
+input[type="email"] {
+    width: 70%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    color: #111;
+    background: #fff;
+    outline: none;
+    transition: border-color 0.15s;
+}
+
+/* Input focus */
+input:focus,
+select:focus {
+    outline: none;
+    border: 4px solid transparent;
+    background-image: linear-gradient(white, white),
+                      linear-gradient(to right, #add8e6, #87ceeb);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    border-radius: 12px;
+    box-shadow: 0 0 8px rgba(135, 206, 235, 0.4);
+    padding: 12px 15px;
+}
+
+/* Input placeholder */
+input::placeholder {
+    color: #bbb;
+}
+
+/* Payment box */
+.payment-box {
+    width: 70%;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    margin: 20px 0;
+}
+
+/* Payment box first child */
+.payment-box > *:first-child {
+    border-radius: 10px 10px 0 0;
+}
+
+/* Payment box last child */
+.payment-box > *:last-child {
+    border-radius: 0 0 10px 10px;
+}
+
+/* Payment tab */
+.payment-tab {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #111;
+    margin-left: 10px;
+}
+
+/* Payment tab icon */
+.payment-tab img {
+    width: 18px;
+    height: 18px;
+}
+
+/* Card inner */
+.card-inner {
+    padding: 14px 16px;
+    width: 100%;
+}
+
+/* Card number row */
+.card-num-row {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 8px 8px 0 0;
+    padding: 10px 12px;
+    background: #fff;
+    gap: 8px;
+}
+
+/* Card number input */
+.card-num-row input {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 14px;
+    color: #111;
+    padding: 0;
+}
+
+/* Card logos */
+.card-logos {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+/* Card logo */
+.cl {
+    height: 22px;
+    border-radius: 4px;
+    font-size: 5px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+
+/* Visa */
+.cl.visa {
+    background: #1434CB;
+    letter-spacing: -0.5px;
+}
+
+/* Mastercard */
+.cl.mc {
+    background: linear-gradient(to right, #EB001B 40%, #F79E1B);
+}
+
+/* Amex */
+.cl.amex {
+    background: #2E77BC;
+}
+
+/* JCB */
+.cl.jcb {
+    background: #003087;
+}
+
+/* Card exp & cvc */
+.card-exp-cvc {
+    display: flex;
+    border: 1px solid #ddd;
+    border-top: none;
+    border-radius: 0 0 8px 8px;
+    overflow: hidden;
+}
+
+/* Card exp input */
+.card-exp-cvc input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 10px 12px;
+    font-size: 14px;
+    color: #111;
+}
+
+/* CVC wrap */
+.cvc-wrap {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    border-left: 1px solid #ddd;
+    padding-right: 10px;
+}
+
+/* CVC input */
+.cvc-wrap input {
+    border: none;
+    outline: none;
+    flex: 1;
+    padding: 10px 12px;
+    font-size: 14px;
+    color: #111;
+}
+
+/* CVC icon */
+.cvc-icon {
+    font-size: 3px;
+}
+
+/* Card name */
+.card-name {
+    padding: 0 16px 14px;
+}
+
+/* Card country */
+.card-country {
+    padding: 0 16px 14px;
+}
+
+/* Save box */
+.save-box {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 14px 8px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    width: 70%;
+}
+
+/* Save checkbox */
+.save-box input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin-top: 2px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+/* Save title */
+.save-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #111;
+}
+
+/* Save sub */
+.save-sub {
+    font-size: 12px;
+    color: #888;
+    margin-top: 2px;
+}
+
+/* Save sub link */
+.save-sub a {
+    color: #111;
+    text-decoration: underline;
+}
+
+/* Terms row */
+.terms-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Terms checkbox */
+.terms-row input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/* Terms text */
+.terms-row span {
+    font-size: 13px;
+    color: #555;
+}
+
+/* Terms link */
+.terms-row a {
+    color: #111;
+    text-decoration: underline;
+}
+
+/* Subscribe button */
+.subscribe-btn {
+    width: 70%;
+    padding: 15px;
+    background: #111;
+    color: #8f8f8f;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+/* Subscribe button hover */
+.subscribe-btn:hover {
+    background: #333;
+}
+
+/* Footer note */
+.footer-note {
+    font-size: 12px;
+    color: #868383;
+    text-align: center;
+    line-height: 1.6;
+    font-weight: 400;
+    width:510px;
+}
+
+/* Powered by */
+.powered-by {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 12px;
+    color: #aaa;
+    width: 510px;
+}
+
+/* Powered by link */
+.powered-by a {
+    color: #aaa;
+    text-decoration: none;
+}
+
+/* Powered by link hover */
+.powered-by a:hover {
+    color: #111111;
+}
+
+/* Stripe word */
+.stripe-word {
+    font-weight: 900;
+    color: #a0a0ac;
+    font-size: 14px;
+}

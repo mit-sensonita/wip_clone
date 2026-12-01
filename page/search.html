@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Search</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/search.css">
+</head>
+
+<body>
+
+     <!-- Sidebar -->
+    <div class="left-sidebar">
+
+        <div class="sidebar-top">
+            <a href="#" class="logo-link">
+                <img src="../images/logo.svg" alt="WIP logo">
+            </a>
+        </div>
+
+        <div class="sidebar-center">
+            <a href="../index.html">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"
+                    data-slot="icon" class="size-7 hidden group-data-current-page:block">
+                    <path
+                        d="M11.47 3.841a.75.75 0 0 1 1.06 0l8.69 8.69a.75.75 0 1 0 1.06-1.061l-8.689-8.69a2.25 2.25 0 0 0-3.182 0l-8.69 8.69a.75.75 0 1 0 1.061 1.06l8.69-8.689Z">
+                    </path>
+                    <path
+                        d="m12 5.432 8.159 8.159c.03.03.06.058.091.086v6.198c0 1.035-.84 1.875-1.875 1.875H15a.75.75 0 0 1-.75-.75v-4.5a.75.75 0 0 0-.75-.75h-3a.75.75 0 0 0-.75.75V21a.75.75 0 0 1-.75.75H5.625a1.875 1.875 0 0 1-1.875-1.875v-6.198a2.29 2.29 0 0 0 .091-.086L12 5.432Z">
+                    </path>
+                </svg>
+            </a>
+            <a href="../page/row.html">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" aria-hidden="true" data-slot="icon"
+                    class="size-7 group-data-current-page:hidden">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0">
+                    </path>
+                </svg>
+            </a>
+            <a href="../page/message.html">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" aria-hidden="true" data-slot="icon"
+                    class="size-7 group-data-current-page:hidden">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75">
+                    </path>
+                </svg>
+            </a>
+            <a href="../page/post.html">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" aria-hidden="true" data-slot="icon"
+                    class="size-7 group-data-current-page:hidden">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M12 7.5h1.5m-1.5 3h1.5m-7.5 3h7.5m-7.5 3h7.5m3-9h3.375c.621 0 1.125.504 1.125 1.125V18a2.25 2.25 0 0 1-2.25 2.25M16.5 7.5V18a2.25 2.25 0 0 0 2.25 2.25M16.5 7.5V4.875c0-.621-.504-1.125-1.125-1.125H4.125C3.504 3.75 3 4.254 3 4.875V18a2.25 2.25 0 0 0 2.25 2.25h13.5M6 7.5h3v3H6v-3Z">
+                    </path>
+                </svg>
+            </a>
+            <a href="../page/upgrade.html">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" aria-hidden="true" data-slot="icon"
+                    class="size-7 group-data-current-page:hidden">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z">
+                    </path>
+                </svg>
+            </a>
+            <a href="../page/video.html">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" aria-hidden="true" data-slot="icon"
+                    class="size-7 group-data-current-page:hidden">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="m15.75 10.5 4.72-4.72a.75.75 0 0 1 1.28.53v11.38a.75.75 0 0 1-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 0 0 2.25-2.25v-9a2.25 2.25 0 0 0-2.25-2.25h-9A2.25 2.25 0 0 0 2.25 7.5v9a2.25 2.25 0 0 0 2.25 2.25Z">
+                    </path>
+                </svg>
+            </a>
+            <a href="../page/search.html">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" aria-hidden="true" data-slot="icon"
+                    class="size-7 group-data-current-page:hidden">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"></path>
+                </svg>
+            </a>
+            <a href="../page/more.html">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"
+                    data-slot="icon" class="size-7 hidden group-data-current-page:block">
+                    <path fill-rule="evenodd"
+                        d="M4.5 12a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Zm6 0a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Zm6 0a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Z"
+                        clip-rule="evenodd"></path>
+                </svg>
+            </a>
+        </div>
+
+        <div class="sidebar-bottom">
+            <a href="../page/join.html" class="btn-join">Join</a>
+            <a href="../page/key.html" class="btn-key">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"
+                    data-slot="icon" class="size-5">
+                    <path fill-rule="evenodd"
+                        d="M14 6a4 4 0 0 1-4.899 3.899l-1.955 1.955a.5.5 0 0 1-.353.146H5v1.5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-2.293a.5.5 0 0 1 .146-.353l3.955-3.955A4 4 0 1 1 14 6Zm-4-2a.75.75 0 0 0 0 1.5.5.5 0 0 1 .5.5.75.75 0 0 0 1.5 0 2 2 0 0 0-2-2Z"
+                        clip-rule="evenodd"></path>
+                </svg>
+            </a>
+        </div>
+
+    </div>
+    <!-- //Sidebar -->
+
+
+    <!-- Main -->
+    <div class="main">
+
+        <!-- Center Left -->
+        <div class="center-left">
+            <div class="search-section">
+                <input type="text" placeholder="What are you looking for?" class="search-bar">
+                <button class="search-button">Search</button>
+            </div>
+
+            <div class="tabs">
+                <a href="#" class="tab active" onclick="showTab(event, 'todos')">Todos</a>
+                <a href="#" class="tab" onclick="showTab(event, 'projects')">Projects</a>
+                <a href="#" class="tab" onclick="showTab(event, 'users')">Users</a>
+                <a href="#" class="tab" onclick="showTab(event, 'posts')">Posts</a>
+            </div>
+
+            <!-- Todos -->
+            <div class="feed-container tab-content" id="todos">
+
+                <div class="first-main">
+                    <div class="more-btn"><span></span><span></span><span></span></div>
+                    <div class="post-header">
+                        <div class="avatar-placeholder">
+                            <img src="../images/card/mryinfro1pdsm0jt5cl0e3xnq7eq.webp" alt="Michael Sumner">
+                        </div>
+                        <div class="user-info">
+                            <span class="user-name">Michael Sumner</span>
+                            <span class="user-handle">@mb_sumner</span>
+                        </div>
+                    </div>
+                    <div class="post-body">
+                        <div class="check-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M5 13l4 4L19 7" />
+                            </svg>
+                        </div>
+                        <span class="post-text">morning breakfast</span>
+                        <span class="hashtag">#life</span>
+                    </div>
+                    <div class="post-actions">
+                        <div class="actions-left">
+                            <button class="like-btn">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                                </svg>
+                                0
+                            </button>
+                            <button class="reply-btn">Reply</button>
+                        </div>
+                        <span class="post-time">19m ago</span>
+                    </div>
+                </div>
+
+                <div class="first-main">
+                    <div class="more-btn"><span></span><span></span><span></span></div>
+                    <div class="post-header">
+                        <div class="avatar-placeholder">
+                            <img src="../images/card/e-muy.webp" alt="Jason Leow">
+                        </div>
+                        <div class="user-info">
+                            <span class="user-name">Jason Leow</span>
+                            <span class="user-handle">@jasonleow</span>
+                        </div>
+                    </div>
+                    <div class="post-body">
+                        <span class="post-text">
+                            ✅ 🥫 Added 1 new preset - for Canned Support tool for my Carrd tech support work - demo
+                            version
+                            <a href="#" class="post-link">jasonleow.com/cannedsupport</a>
+                        </span>
+                        <div class="post-tags">
+                            <span class="tag-with-icon">
+                                <img src="../images/card/e-muyt.webp" alt="" class="tag-icon">
+                                <a href="#" class="hashtag">#pluginsforcarrd</a>
+                            </span>
+                            <span>#cannedsupport</span>
+                        </div>
+                    </div>
+                    <div class="post-actions">
+                        <div class="actions-left">
+                            <button class="like-btn">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                                </svg>
+                                0
+                            </button>
+                            <button class="reply-btn">Reply</button>
+                        </div>
+                        <span class="post-time">6h ago</span>
+                    </div>
+                </div>
+
+                <div class="first-main">
+                    <div class="more-btn"><span></span><span></span><span></span></div>
+                    <div class="post-header">
+                        <div class="avatar-placeholder">
+                            <img src="../images/card/brop.webp" alt="Joda Stößer">
+                        </div>
+                        <div class="user-info">
+                            <span class="user-name">Joda Stößer <span class="pro-badge">PRO</span></span>
+                            <span class="user-handle">@SimJoSt</span>
+                        </div>
+                    </div>
+                    <div class="post-body">
+                        <span class="post-text">✅ Meet initially with a new client</span>
+                        <div class="post-tags">
+                            <span class="tag-with-icon">
+                                <img src="../images/card/bp.webp" alt="" class="tag-icon">
+                                <a href="#" class="hashtag">#pluginsforcarrd</a>
+                            </span>
+                            <span>#cannedsupport</span>
+                        </div>
+                    </div>
+                    <div class="post-actions">
+                        <div class="actions-left">
+                            <button class="like-btn">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                                </svg>
+                                0
+                            </button>
+                            <button class="reply-btn">Reply</button>
+                        </div>
+                        <span class="post-time">6h ago</span>
+                    </div>
+                </div>
+
+                <div class="first-main">
+                    <div class="more-btn"><span></span><span></span><span></span></div>
+                    <div class="post-header">
+                        <div class="avatar-placeholder">
+                            <img src="../images/card/bro-pic.webp" alt="Julien Le Coupanec">
+                        </div>
+                        <div class="user-info">
+                            <span class="user-name">Julien Le Coupanec <span class="pro-badge">PRO</span></span>
+                            <span class="user-handle">@LeCoupa</span>
+                        </div>
+                    </div>
+                    <div class="post-body">
+                        <span class="post-text">✅ checking conductor</span>
+                        <div class="post-tags">
+                            <span class="tag-with-icon">
+                                <img src="../images/card/picbro.webp" alt="" class="tag-icon">
+                                <a href="#" class="hashtag">#pluginsforcarrd</a>
+                            </span>
+                            <span style="color: rgb(52, 144, 243);">www.conductor.build/</span>
+                            <div class="img-pic">
+                                <img src="../images/card/picp.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-actions">
+                        <div class="actions-left">
+                            <button class="like-btn">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                                </svg>
+                                0
+                            </button>
+                            <button class="reply-btn">Reply</button>
+                        </div>
+                        <span class="post-time">6h ago</span>
+                    </div>
+                </div>
+
+                <div class="first-main">
+                    <div class="more-btn"><span></span><span></span><span></span></div>
+                    <div class="post-header">
+                        <div class="avatar-placeholder">
+                            <img src="../images/card/e-muy.webp" alt="Jason Leow">
+                        </div>
+                        <div class="user-info">
+                            <span class="user-name">Jason Leow</span>
+                            <span class="user-handle">@jasonleow</span>
+                            <a href="#" class="post-link">jasonleow.com/cannedsupport</a>
+                        </div>
+                    </div>
+                    <div class="post-body">
+                        <span class="post-text">
+                            ✅ Spring cleaning my LinkedIn connections - deleted about half! Time for a new path - bye
+                            bye
+                            design thinking, hello dev + indie hacking. 555 hahaha #indiejourney
+                        </span>
+                        <div class="post-tags">
+                            <span class="tag-with-icon">
+                                <img src="../images/card/picbro.webp" alt="" class="tag-icon">
+                                <a href="#" class="hashtag">#pluginsforcarrd</a>
+                            </span>
+                            <span style="color: rgb(52, 144, 243);">www.conductor.build/</span>
+                            <div class="img-pic">
+                                <img src="../images/card/e-search.jpg" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-actions">
+                        <div class="actions-left">
+                            <button class="like-btn">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                                </svg>
+                                0
+                            </button>
+                            <button class="reply-btn">Reply</button>
+                        </div>
+                        <span class="post-time">6h ago</span>
+                    </div>
+                </div>
+
+                <div class="first-main">
+                    <div class="more-btn"><span></span><span></span><span></span></div>
+                    <div class="post-header">
+                        <div class="avatar-placeholder">
+                            <img src="../images/card/geert.webp" alt="Geert Jan Sloos">
+                        </div>
+                        <div class="user-info">
+                            <span class="user-name">Geert Jan Sloos</span>
+                            <span class="user-handle">@geertjan</span>
+                        </div>
+                    </div>
+                    <div class="post-body">
+                        <div class="check-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M5 13l4 4L19 7" />
+                            </svg>
+                        </div>
+                        <span class="post-text">Played with some SEO tweaks today</span>
+                    </div>
+                    <div class="post-actions">
+                        <div class="actions-left">
+                            <button class="like-btn">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                                </svg>
+                                0
+                            </button>
+                            <button class="reply-btn">Reply</button>
+                        </div>
+                        <span class="post-time">19m ago</span>
+                    </div>
+                </div>
+
+                <div class="first-main">
+                    <div class="more-btn"><span></span><span></span><span></span></div>
+                    <div class="post-header">
+                        <div class="avatar-placeholder">
+                            <img src="../images/card/ju.svg" alt="John Urbank">
+                        </div>
+                        <div class="user-info">
+                            <span class="user-name">John Urbank</span>
+                            <span class="user-handle">@jurbank</span>
+                        </div>
+                    </div>
+                    <div class="post-body">
+                        <span class="post-text">
+                            ✅ Tried vibe desigining, can't do it. really struggle with ai gen design. Rolling my own.
+                            Inspired by kids books. #PostGo
+                        </span>
+                        <div class="post-tags">
+                            <div class="img-pictwo">
+                                <img src="../images/card/coconut.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-actions">
+                        <div class="actions-left">
+                            <button class="like-btn">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                                </svg>
+                                0
+                            </button>
+                            <button class="reply-btn">Reply</button>
+                        </div>
+                        <span class="post-time">6h ago</span>
+                    </div>
+                </div>
+
+                <div class="first-main">
+                    <div class="more-btn"><span></span><span></span><span></span></div>
+                    <div class="post-header">
+                        <div class="avatar-placeholder">
+                            <img src="../images/card/daniel.webp" alt="Daniel Hemmati">
+                        </div>
+                        <div class="user-info">
+                            <span class="user-name">Daniel Hemmati</span>
+                            <span class="user-handle">@danielhemmati</span>
+                        </div>
+                    </div>
+                    <div class="post-body">
+                        <div class="check-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M5 13l4 4L19 7" />
+                            </svg>
+                        </div>
+                        <span class="post-text">Gym</span>
+                    </div>
+                    <div class="post-actions">
+                        <div class="actions-left">
+                            <button class="like-btn">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                                </svg>
+                                0
+                            </button>
+                            <button class="reply-btn">Reply</button>
+                        </div>
+                        <span class="post-time">19m ago</span>
+                    </div>
+                </div>
+
+                <div class="first-main">
+                    <div class="more-btn"><span></span><span></span><span></span></div>
+                    <div class="post-header">
+                        <div class="avatar-placeholder">
+                            <img src="../images/card/romain.webp" alt="Romain Simon">
+                        </div>
+                        <div class="user-info">
+                            <span class="user-name">Romain Simon</span>
+                            <span class="user-handle">@romainsimon</span>
+                        </div>
+                    </div>
+                    <div class="post-body">
+                        <div class="check-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M5 13l4 4L19 7" />
+                            </svg>
+                        </div>
+                        <span class="post-text">Réutilisation</span>
+                        <a href="#" class="post-link">www.data.gouv.fr/reuses/prix-…</a>
+                    </div>
+                    <div class="post-actions">
+                        <div class="actions-left">
+                            <button class="like-btn">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                                </svg>
+                                0
+                            </button>
+                            <button class="reply-btn">Reply</button>
+                        </div>
+                        <span class="post-time">19m ago</span>
+                    </div>
+                </div>
+
+                <div class="first-main">
+                    <div class="more-btn"><span></span><span></span><span></span></div>
+                    <div class="post-header">
+                        <div class="avatar-placeholder">
+                            <img src="../images/card/yahia.webp" alt="Yahia Bakour">
+                        </div>
+                        <div class="user-info">
+                            <span class="streak-name">levelsio <span class="pro-badge">PRO</span></span>
+                            <span class="user-name">Yahia Bakour</span>
+                            <span class="user-handle">@YahiaBakour</span>
+                        </div>
+                    </div>
+                    <div class="post-body">
+                        <div class="check-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M5 13l4 4L19 7" />
+                            </svg>
+                        </div>
+                        <span class="post-text">Played with some SEO tweaks today</span>
+                    </div>
+                    <div class="post-actions">
+                        <div class="actions-left">
+                            <button class="like-btn">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                                </svg>
+                                0
+                            </button>
+                            <button class="reply-btn">Reply</button>
+                        </div>
+                        <span class="post-time">19m ago</span>
+                    </div>
+                </div>
+
+                <div class="first-main">
+                    <div class="more-btn"><span></span><span></span><span></span></div>
+                    <div class="post-header">
+                        <div class="avatar-placeholder">
+                            <img src="../images/card/geert.webp" alt="Geert Jan Sloos">
+                        </div>
+                        <div class="user-info">
+                            <span class="user-name">Geert Jan Sloos</span>
+                            <span class="user-handle">@geertjan</span>
+                        </div>
+                    </div>
+                    <div class="post-body">
+                        <div class="check-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M5 13l4 4L19 7" />
+                            </svg>
+                        </div>
+                        <span class="post-text">Played with some SEO tweaks today</span>
+                    </div>
+                    <div class="post-actions">
+                        <div class="actions-left">
+                            <button class="like-btn">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                                </svg>
+                                0
+                            </button>
+                            <button class="reply-btn">Reply</button>
+                        </div>
+                        <span class="post-time">19m ago</span>
+                    </div>
+                </div>
+
+                <div class="first-main">
+                    <div class="more-btn"><span></span><span></span><span></span></div>
+                    <div class="post-header">
+                        <div class="avatar-placeholder">
+                            <img src="../images/card/tom.webp" alt="Tom Mikulin">
+                        </div>
+                        <div class="user-info">
+                            <span class="streak-name">levelsio <span class="pro-badge">PRO</span></span>
+                            <span class="user-name">Tom Mikulin</span>
+                            <span class="user-handle">@Tom</span>
+                        </div>
+                    </div>
+                    <div class="post-body">
+                        <span class="post-text">✅ have to go with out plumber to buy a new sink and a new pipe</span>
+                        <div class="post-tags">
+                            <span class="tag-with-icon">
+                                <img src="../images/card/e-muyt.webp" alt="" class="tag-icon">
+                                <a href="#" class="hashtag">#pluginsforcarrd</a>
+                            </span>
+                            <span>house workers are a totally different breed of people to deal with, I think I can
+                                write a book on just that subject</span>
+                        </div>
+                    </div>
+                    <div class="post-actions">
+                        <div class="actions-left">
+                            <button class="like-btn">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                                </svg>
+                                0
+                            </button>
+                            <button class="reply-btn">Reply</button>
+                        </div>
+                        <span class="post-time">19m ago</span>
+                    </div>
+                </div>
+
+            </div>
+            <!-- //Todos -->
+
+            <!-- Projects -->
+            <div class="feed-container tab-content" id="projects" style="display:none;">
+                <div class="project-card" style="background:#eafad7;">
+                    <div class="project-main">
+                        <div class="project-info">
+                            <div class="project-name">algotype</div>
+                            <div class="project-desc">Build algorithm muscle memory</div>
+                        </div>
+                        <div class="project-emoji">👨‍💻</div>
+                    </div>
+                    <div class="project-footer">
+                        <div class="avatar-circle" style="background:#7c3aed;">SN</div>
+                        <span class="project-handle">@seannam</span>
+                    </div>
+                </div>
+
+                <div class="project-card" style="background:#faf9e1;">
+                    <div class="project-main">
+                        <div class="project-info">
+                            <div class="project-name">life</div>
+                            <div class="project-desc">My life, but better</div>
+                        </div>
+                        <div class="project-emoji">🧬</div>
+                    </div>
+                    <div class="project-footer">
+                        <!-- FIX: added alt attribute -->
+                        <img src="../images/rigth/bi.webp" class="avatar-img" alt="">
+                        <span class="project-handle">@wes</span>
+                    </div>
+                </div>
+
+                <div class="project-card" style="background:#fbf1dd;">
+                    <div class="project-main">
+                        <div class="project-info">
+                            <div class="project-name">Zilt</div>
+                            <div class="project-desc">A CRM for location-based service businesses</div>
+                        </div>
+                        <div class="project-emoji">📍</div>
+                    </div>
+                    <div class="project-footer">
+                        <img src="../images/rigth/bi.webp" class="avatar-img" alt="">
+                        <span class="project-handle">@wes</span>
+                    </div>
+                </div>
+
+                <div class="project-card" style="background:#f9e7d6;">
+                    <div class="project-main">
+                        <div class="project-info">
+                            <div class="project-name">Offerte.cc</div>
+                            <div class="project-desc">Making quotes, but 10x faster and 10x better with AI.</div>
+                        </div>
+                        <div class="project-emoji">📄</div>
+                    </div>
+                    <div class="project-footer">
+                        <img src="../images/rigth/bi.webp" class="avatar-img" alt="">
+                        <span class="project-handle">@wes</span>
+                    </div>
+                </div>
+
+                <div class="project-card" style="background:#f9dbd9;">
+                    <div class="project-main">
+                        <div class="project-info">
+                            <div class="project-name">motion control ai</div>
+                            <div class="project-desc">turns static images into dynamic, lifelike videos</div>
+                        </div>
+                        <div class="project-emoji">🎬</div>
+                    </div>
+                    <div class="project-footer">
+                        <img src="../images/rigth/mo.webp" class="avatar-img" alt="">
+                        <span class="project-handle">@theaquest</span>
+                    </div>
+                </div>
+
+                <div class="project-card" style="background:#ece9e9;">
+                    <div class="project-main">
+                        <div class="project-info">
+                            <div class="project-name">Let Me Emoji That For You</div>
+                            <div class="project-desc">The passive-aggressive way to help someone find an emoji</div>
+                        </div>
+                        <div class="project-emoji">😝</div>
+                    </div>
+                    <div class="project-footer">
+                        <!-- FIX: encoded space in filename and added alt -->
+                        <img src="../images/rigth/let%20.webp" class="avatar-img" alt="">
+                        <span class="project-handle">@Nomadsteve</span>
+                    </div>
+                </div>
+
+                <div class="project-card" style="background:#fbefff;">
+                    <div class="project-main">
+                        <div class="project-info">
+                            <div class="project-name">Samay</div>
+                            <div class="project-desc">Time tracking for small businesses that just works</div>
+                        </div>
+                        <div class="project-emoji">⏱️</div>
+                    </div>
+                    <div class="project-footer">
+                        <div class="avatar-circle" style="background:#f97316;">S</div>
+                        <span class="project-handle">@samay</span>
+                    </div>
+                </div>
+            </div>
+            <!-- //Projects -->
+
+            <!-- Users -->
+            <div class="feed-container tab-content" id="users" style="display:none;">
+            </div>
+            <!--// Users -->
+
+            <!-- Posts -->
+            <!-- FIX: changed <a class="post-card"> wrapping elements to <div> to prevent
+                 button-inside-a violations; added onclick for navigation instead -->
+            <div class="feed-container tab-content" id="posts" style="display:none;">
+                <div class="post-card" onclick="location.href='post1.html'" style="cursor:pointer;">
+                    <div class="post-header">
+                        <div class="user-hover-wrapper">
+                            <img src="../images/card/alex.webp" alt="" class="post-avatar">
+                            <div class="profile-popup">
+                                <div class="popup-top">
+                                    <img src="../images/card/alex.webp" alt="" class="popup-avatar">
+                                    <button class="follow-btn">Follow</button>
+                                </div>
+                                <p class="popup-name">Alex <span class="pro-badge">PRO</span></p>
+                                <p class="popup-handle">@alexsdev</p>
+                                <p class="popup-bio">Love to build new projects</p>
+                                <div class="popup-link">🌍</div>
+                            </div>
+                        </div>
+                        <div class="user-info">
+                            <span class="user-name">Alex <span class="pro-badge">PRO</span></span>
+                            <span class="user-handle">@alexsdev</span>
+                        </div>
+                    </div>
+                    <p class="post-title"><span class="milestone-badge">MILESTONE</span> Day 1: launched the first
+                        version of tile claiming on the globe</p>
+                    <p class="post-excerpt">Started working on GlobeClaim today. Goal is to rethink how projects get
+                        discovered - instead of directories, everything exists on a 3D globe. Today I shipped the first
+                        version of the claiming system: you can select tiles and attach a project to them. Still very
+                        basic, but...</p>
+                    <div class="post-footer"><span class="read-btn">Read post</span></div>
+                </div>
+
+                <div class="post-card" onclick="location.href='post2.html'" style="cursor:pointer;">
+                    <div class="post-header">
+                        <div class="user-hover-wrapper">
+                            <img src="../images/card/py.svg" alt="" class="post-avatar">
+                            <div class="profile-popup">
+                                <div class="popup-top">
+                                    <img src="../images/card/py.svg" alt="" class="popup-avatar">
+                                    <button class="follow-btn">Follow</button>
+                                </div>
+                                <p class="popup-name">Pavel Yuruts <span class="pro-badge">PRO</span></p>
+                                <p class="popup-handle">@pavely</p>
+                                <p class="popup-bio">Love to build new projects</p>
+                                <div class="popup-link">🌍</div>
+                            </div>
+                        </div>
+                        <div class="user-info">
+                            <span class="user-name">Pavel Yuruts <span class="pro-badge">PRO</span></span>
+                            <span class="user-handle">@pavely</span>
+                        </div>
+                    </div>
+                    <p class="post-title"><span class="milestone-badge">MILESTONE</span> Release paid version</p>
+                    <p class="post-excerpt">Almost two weeks have passed since I've released 1.1.0 version. I was
+                        planning to start building the paid version of the app but I've been lacking motivation. So,
+                        it's time to stop procrastinating. Currently the app is free to use. But this milestone is about
+                        developing...</p>
+                    <div class="post-footer"><span class="read-btn">Read post</span></div>
+                </div>
+
+                <div class="post-card" onclick="location.href='post3.html'" style="cursor:pointer;">
+                    <div class="post-header">
+                        <div class="user-hover-wrapper">
+                            <img src="../images/card/georgy.webp" alt="" class="post-avatar">
+                            <div class="profile-popup">
+                                <div class="popup-top">
+                                    <img src="../images/card/georgy.webp" alt="" class="popup-avatar">
+                                    <button class="follow-btn">Follow</button>
+                                </div>
+                                <p class="popup-name">Georgy Alaverdyan <span class="pro-badge">PRO</span></p>
+                                <p class="popup-handle">@georgy</p>
+                                <p class="popup-bio">Love to build new projects</p>
+                                <div class="popup-link">🌍</div>
+                            </div>
+                        </div>
+                        <div class="user-info">
+                            <span class="user-name">Georgy Alaverdyan <span class="pro-badge">PRO</span></span>
+                            <span class="user-handle">@georgy</span>
+                        </div>
+                    </div>
+                    <p class="post-title">First experience with Claude Code — is this normal?</p>
+                    <p class="post-excerpt">Hey, guys! Today I've bought an LLM subscription for the first time (Claude
+                        Pro plan) and wanted to give it a go on a real project task. I've been watching Claude Code
+                        videos for quite a while, read the docs (regarding Claude Code in desktop app though), and,
+                        well,...</p>
+                    <div class="post-footer"><span class="read-btn">Read post</span></div>
+                </div>
+
+                <div class="post-card" onclick="location.href='post4.html'" style="cursor:pointer;">
+                    <div class="post-header">
+                        <div class="user-hover-wrapper">
+                            <img src="../images/card/Rod.webp" alt="" class="post-avatar">
+                            <div class="profile-popup">
+                                <div class="popup-top">
+                                    <img src="../images/card/Rod.webp" alt="" class="popup-avatar">
+                                    <button class="follow-btn">Follow</button>
+                                </div>
+                                <p class="popup-name">Rod <span class="pro-badge">PRO</span></p>
+                                <p class="popup-handle">@rod</p>
+                                <p class="popup-bio">Love to build new projects</p>
+                                <div class="popup-link">🌍</div>
+                            </div>
+                        </div>
+                        <div class="user-info">
+                            <span class="user-name">Rod <span class="pro-badge">PRO</span></span>
+                            <span class="user-handle">@rod</span>
+                        </div>
+                    </div>
+                    <p class="post-title">What's the best cost effective platform to send</p>
+                    <p class="post-excerpt">Hey WIPers👋🏻 What's the best cost effectivo send broadcasted
+                        emails via API? I use EmailOctopus and I'm happy but it doesn't  emails via API
+                        (Broadcast) so I'd need to migrate. I don't dare to use Amazon SES...</p>
+                    <div class="post-footer"><span class="read-btn">Read post</span></div>
+                </div>
+            </div>
+            <!-- //Posts -->
+
+        </div>
+        <!-- //Center Left -->
+
+        <!-- Center Right -->
+        <div class="center-right">
+            <div class="search-card">
+                <h2>Search Operators</h2>
+                <div class="operator-group">
+                    <span class="code-text">from:marc</span>
+                    <span class="description">Created by @marc</span>
+                </div>
+                <div class="operator-group">
+                    <span class="code-text">before:2018-01-01</span>
+                    <span class="description">Created before 2018</span>
+                </div>
+                <div class="operator-group">
+                    <span class="code-text">after:2018-01-01</span>
+                    <span class="description">Created in 2018 or later</span>
+                </div>
+                <div class="operator-group">
+                    <span class="code-text">#life</span>
+                    <span class="description">Tagged with #life</span>
+                </div>
+                <div class="operator-group">
+                    <span class="code-text">@marc</span>
+                    <span class="description">Mentioning @marc</span>
+                </div>
+            </div>
+        </div>
+        <!-- //Center Right -->
+
+    </div>
+    <!-- //Main -->
+
+ <script src="../js/search.js"></script>
+
+</body>
+</html>
